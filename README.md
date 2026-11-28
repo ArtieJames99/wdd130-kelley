@@ -11,8 +11,8 @@ Starter homepage for client John Kelley. The full site design and content will b
 ## Planned pages
 
 - `index.html` — Home page — AJ Jex
-- `page1.html` — Assigned child page — Joseph McClure
-- `page2.html` — Assigned child page — Courtney Berry
+- `about Us.html` — Assigned child page — Joseph McClure
+- `Races.html` — Assigned child page — Courtney Berry
 
 ## Published site
 
