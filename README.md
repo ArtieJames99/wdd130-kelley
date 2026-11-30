@@ -12,7 +12,7 @@ Starter homepage for client John Kelley. The full site design and content will b
 
 - `index.html` — Home page — AJ Jex
 - `about Us.html` — Assigned child page — Joseph McClure
-- `Races.html` — Assigned child page — Courtney Berry
+- `page2.html` — Races — Assigned child page — Courtney Berry ([live page](https://artiejames99.github.io/wdd130-kelley/page2.html))
 
 ## Published site
 
