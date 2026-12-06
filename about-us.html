@@ -1,11 +1,207 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Biting Goats</title>
-    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            margin: 0;
+            padding: 15px 0 30px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            background-color: #262626;
+        }
+        header {
+            width: min(100% - 30px, 950px);
+            min-height: 185px;
+            margin: 0 auto;
+            padding: 20px 20px 20px 230px;
+            background-color: #e60000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        header img {
+            position: absolute;
+            left: 0;
+            top: -10px;
+            width: 200px;
+            height: auto;
+        }
+        h1, h2, h3 {
+            font-weight: normal;
+            margin: 0;
+        }
+        header h1 {
+            font-size: 55px;
+            text-align: center;
+        }
+        nav {
+            margin-top: 30px;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px 55px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            width: min(100% - 30px, 950px);
+            margin: 0 auto;
+            padding: 25px 30px 60px;
+            background-color: #b7b8b8;
+        }
+        main section {
+            display: grid;
+            grid-template-columns: 35% 65%;
+            align-items: center;
+            min-height: 240px;
+            margin-bottom: 25px;
+            position: relative;
+        }
+        main section:nth-of-type(even) {
+            grid-template-columns: 65% 35%;
+        }
+        main section h2 {
+            background-color: #dddddd;
+            color: white;
+            min-height: 225px;
+            padding: 25px;
+            font-size: 55px;
+        }
+        main section:first-of-type div {
+            background-color: #7d7d7d;
+            min-height: 250px;
+            z-index: 2;
+        }
+        main section:first-of-type h2 {
+            order: 2;
+        }
+        main section:nth-of-type(2) h2 {
+            order: 1;
+        }
+        main section:nth-of-type(2) div {
+            order: 2;
+            background-color: #dddddd;
+            color: #171817;
+            min-height: 225px;
+            padding: 25px;
+        }
+        main section:nth-of-type(3) {
+            display: block;
+        }
+        main section:nth-of-type(3) h2 {
+            min-height: 225px;
+            width: 100%;
+        }
+        main section:nth-of-type(4) h2 {
+            order: 1;
+        }
+
+        main section:nth-of-type(4) div {
+            order: 2;
+            background-color: #dddddd;
+            color: #171817;
+            min-height: 225px;
+            padding: 25px;
+        }
+        main p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+        footer {
+            width: min(100% - 30px, 950px);
+            min-height: 80px;
+            margin: 0 auto;
+            padding: 10px 30px;
+            background-color: #e60000;
+        }
+
+        footer h3 {
+            font-size: 40px;
+            font-weight: normal;
+        }
+        @media (max-width: 650px) {
+
+            header {
+                padding: 130px 15px 20px;
+            }
+
+            header img {
+                width: 120px;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            header h1 {
+                font-size: 38px;
+            }
+
+            nav ul {
+                gap: 15px 25px;
+            }
+
+            nav a {
+                font-size: 17px;
+            }
+
+            main {
+                padding: 15px;
+            }
+
+            main section,
+            main section:nth-of-type(even) {
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+                margin-bottom: 20px;
+            }
+
+            main section h2 {
+                order: 1 !important;
+                width: 100%;
+                min-height: 130px;
+                font-size: 35px;
+            }
+
+            main section div {
+                order: 2 !important;
+                width: 100%;
+                min-height: 150px;
+            }
+
+            main section:nth-of-type(3) {
+                display: block;
+            }
+
+            footer h3 {
+                font-size: 30px;
+            }
+        }
+    </style>
 </head>
+
 <body>
     <header>
         <img src="images/logo.png" alt="Biting Goats Logo">
